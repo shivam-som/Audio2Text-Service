@@ -10,6 +10,7 @@ A complete minimal yet scalable transcription service that supports:
 - Optional frontend (React + TS)
 - Optional realtime/workflow extensions
 
+<img width="1341" height="893" alt="image" src="https://github.com/user-attachments/assets/363c684e-486d-42ea-9b96-87a69af7d1f5" />
 
 ---
 
@@ -184,4 +185,5 @@ cd frontend
 npm install
 npm run dev
 ```
+
 
